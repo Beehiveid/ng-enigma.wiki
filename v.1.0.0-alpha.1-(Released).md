@@ -4,3 +4,8 @@ New:
 - Easy to use. Straight to the goal
 
 Check the release [here](https://github.com/Beehiveid/ng-enigma/releases/tag/v.1.0.0-alpha.1)
+
+Compatible:
+Backend:
+
+DB:
