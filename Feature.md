@@ -1,4 +1,5 @@
 Released:
+a. v.1.0.0 alpha.1
 - Payment client page for Customers
 - Counter page for Salesperson
 
