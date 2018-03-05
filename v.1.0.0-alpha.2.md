@@ -1,6 +1,6 @@
 Target:
 - [x] Login
-- [ ] Logout
+- [x] Logout
 - [ ] Avatar
 - [ ] Clean routing
 
