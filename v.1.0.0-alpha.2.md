@@ -1,0 +1,10 @@
+Target:
+- [ ] Login
+- [ ] Logout
+- [ ] Avatar
+- [ ] Clean routing
+
+New:
+- Login and handled session
+- New design
+- Avatar system
