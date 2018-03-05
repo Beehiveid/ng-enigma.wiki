@@ -1,1 +1,0 @@
-- [v.1.0.0-alpha.2](https://github.com/Beehiveid/ng-enigma/wiki/v.1.0.0-alpha.2)
