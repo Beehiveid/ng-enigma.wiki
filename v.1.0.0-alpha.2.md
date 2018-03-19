@@ -4,7 +4,7 @@ Target:
 - [x] Avatar
 - [ ] Clean routing
 
-Cek disini untuk: [Functional testing](https://github.com/Beehiveid/ng-enigma/issues/41)
+Cek disini untuk: [Functional checking](https://github.com/Beehiveid/ng-enigma/issues/41)
 
 New:
 - Login and handled session
