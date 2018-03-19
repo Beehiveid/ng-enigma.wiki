@@ -1,0 +1,2 @@
+- Google Chrome (Version 65.0.3325.162 (Official Build) (64-bit))
+- Firefox (59.0.1 (64-bit))
