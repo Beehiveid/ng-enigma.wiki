@@ -1,8 +1,10 @@
 Target:
 - [x] Login
 - [x] Logout
-- [ ] Avatar
+- [x] Avatar
 - [ ] Clean routing
+
+[Funsional testing](https://github.com/Beehiveid/ng-enigma/issues/41)
 
 New:
 - Login and handled session
